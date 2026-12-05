@@ -35,6 +35,6 @@
 
   <rect x="210.0" y="190" width="380" height="32" rx="16" fill="#0F172A" stroke="#1E3A8A"/>
   <text x="228.0" y="211" class="p">&gt;</text>
-  <text x="406.0" y="211" class="r" text-anchor="middle" style="animation-delay:0s">AI agents &amp; tools that actually work</text><text x="406.0" y="211" class="r" text-anchor="middle" style="animation-delay:3s">AI &amp; tech news, explained simply</text><text x="406.0" y="211" class="r" text-anchor="middle" style="animation-delay:6s">AI agents &amp; tools that actually work</text>
+  <text x="406.0" y="211" class="r" text-anchor="middle" style="animation-delay:0s">AI agents &amp; tools that actually work</text><text x="406.0" y="211" class="r" text-anchor="middle" style="animation-delay:3s">AI &amp; tech news, explained simply</text><text x="406.0" y="211" class="r" text-anchor="middle" style="animation-delay:6s">Build useful things with one prompt</text>
   <rect class="cur" x="564.0" y="199" width="7" height="14" rx="1" fill="#60A5FA"/>
 </svg>
