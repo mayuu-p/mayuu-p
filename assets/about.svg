@@ -51,21 +51,21 @@
       <circle class="ico" cx="17" cy="17" r="4.5"/>
       <circle cx="17" cy="17" r="1.6" fill="#60A5FA"/>
       <text x="50" y="12" class="k">MISSION</text>
-      <text x="50" y="30" class="v">Build useful and secure technology</text><text x="50" y="48" class="v">responsibly, every day</text>
+      <text x="50" y="30" class="v">Build useful, secure technology</text><text x="50" y="48" class="v">for real-world problems</text>
     </g>
     <!-- focus -->
     <g transform="translate(430,88)">
       <rect class="ibox" width="34" height="34" rx="9"/>
       <path class="ico" d="M17 7 L19.6 14.4 L27 17 L19.6 19.6 L17 27 L14.4 19.6 L7 17 L14.4 14.4 Z"/>
       <text x="50" y="12" class="k">FOCUS</text>
-      <text x="50" y="30" class="v">Ethical hacking · Cybersecurity</text><text x="50" y="48" class="v">Software · Digital Forensics</text>
+      <text x="50" y="30" class="v">Ethical hacking & security</text><text x="50" y="48" class="v">Software · Digital forensics</text>
     </g>
     <!-- motto -->
     <g transform="translate(430,154)">
       <rect class="ibox" width="34" height="34" rx="9"/>
       <path class="ico" d="M10 21 v-4 a5 5 0 0 1 5 -5 M10 21 h4 v-4 h-4 M20 21 v-4 a5 5 0 0 1 5 -5 M20 21 h4 v-4 h-4"/>
       <text x="50" y="12" class="k">MOTTO</text>
-      <text x="50" y="30" class="v">If it can be built, learn to build it well</text><text x="50" y="48" class="v"></text>
+      <text x="50" y="30" class="v">Learn by building. Secure by design.</text><text x="50" y="48" class="v"></text>
     </g>
   </g>
 </svg>
