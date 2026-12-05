@@ -1,6 +1,6 @@
 <!-- ───────────────────────────── HERO ───────────────────────────── -->
 <p align="center">
-  <img src="assets/hero.svg" alt="Mayur Pisal. Cybersecurity, software builder, Mayuu Labs." width="680" />
+  <img src="assets/hero.svg?v=20261205-1931" alt="Mayur Pisal. Cybersecurity, software builder, Mayuu Labs." width="680" />
 </p>
 
 <!-- ───────────────────────────── ABOUT ───────────────────────────── -->
