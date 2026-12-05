@@ -36,9 +36,9 @@
     <text x="102" y="52" class="h">Mayur Pisal</text>
     <text x="102" y="74" class="k">CYBERSECURITY · SOFTWARE BUILDER</text>
 
-    <text x="28" y="128" class="b">I build practical software and explore</text>
-    <text x="28" y="150" class="b">cybersecurity, ethical hacking and</text>
-    <text x="28" y="172" class="b">secure digital systems through projects.</text>
+    <text x="28" y="128" class="b">I’m Mayur — a cybersecurity learner</text>
+    <text x="28" y="150" class="b">and software builder exploring ethical</text>
+    <text x="28" y="172" class="b">hacking, web apps and secure systems.</text>
 
     <!-- divider -->
     <rect x="404" y="28" width="1" height="164" fill="#1F2937"/>
@@ -51,21 +51,21 @@
       <circle class="ico" cx="17" cy="17" r="4.5"/>
       <circle cx="17" cy="17" r="1.6" fill="#60A5FA"/>
       <text x="50" y="12" class="k">MISSION</text>
-      <text x="50" y="30" class="v">Build useful, secure technology</text><text x="50" y="48" class="v">for real-world problems</text>
+      <text x="50" y="30" class="v">Build useful, secure software</text><text x="50" y="48" class="v">for real-world needs</text>
     </g>
     <!-- focus -->
     <g transform="translate(430,88)">
       <rect class="ibox" width="34" height="34" rx="9"/>
       <path class="ico" d="M17 7 L19.6 14.4 L27 17 L19.6 19.6 L17 27 L14.4 19.6 L7 17 L14.4 14.4 Z"/>
       <text x="50" y="12" class="k">FOCUS</text>
-      <text x="50" y="30" class="v">Cybersecurity, software and</text><text x="50" y="48" class="v">ethical security research</text>
+      <text x="50" y="30" class="v">Ethical hacking, web security,</text><text x="50" y="48" class="v">digital forensics &amp; backend systems</text>
     </g>
     <!-- motto -->
     <g transform="translate(430,154)">
       <rect class="ibox" width="34" height="34" rx="9"/>
       <path class="ico" d="M10 21 v-4 a5 5 0 0 1 5 -5 M10 21 h4 v-4 h-4 M20 21 v-4 a5 5 0 0 1 5 -5 M20 21 h4 v-4 h-4"/>
       <text x="50" y="12" class="k">MOTTO</text>
-      <text x="50" y="30" class="v">Learn by building. Think securely.</text><text x="50" y="48" class="v">Improve with every project</text>
+      <text x="50" y="30" class="v">Learn by building. Think securely.</text><text x="50" y="48" class="v">Create. Improve. Repeat.</text>
     </g>
   </g>
 </svg>
