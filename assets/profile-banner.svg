@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050914"/><stop offset=".55" stop-color="#0b1730"/><stop offset="1" stop-color="#07101e"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#1456c7" stop-opacity=".34"/><stop offset="1" stop-color="#1456c7" stop-opacity="0"/></radialGradient>
+ <linearGradient id="line"><stop stop-color="#143d8c" stop-opacity="0"/><stop offset=".5" stop-color="#3284ff" stop-opacity=".9"/><stop offset="1" stop-color="#143d8c" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="240" rx="18" fill="url(#bg)"/>
+<ellipse cx="850" cy="100" rx="440" ry="190" fill="url(#glow)"/>
+<g stroke="#2869c8" stroke-opacity=".35" fill="none" stroke-width="1">
+<path d="M650 20L760 60 850 25 940 80 1030 35 1150 75M620 130L730 90 820 150 930 120 1040 170 1170 135M700 220L790 175 900 215 1000 180 1110 220"/>
+<path d="M760 60L730 90 820 150 850 25M940 80L930 120 1040 170 1030 35M820 150L790 175 900 215"/>
+</g>
+<g fill="#43a0ff"><circle cx="760" cy="60" r="3"/><circle cx="850" cy="25" r="2.5"/><circle cx="940" cy="80" r="3"/><circle cx="1030" cy="35" r="2.5"/><circle cx="730" cy="90" r="2.5"/><circle cx="820" cy="150" r="3"/><circle cx="930" cy="120" r="2.5"/><circle cx="1040" cy="170" r="3"/><circle cx="790" cy="175" r="2"/><circle cx="900" cy="215" r="2.5"/></g>
+<path d="M40 42H240L275 12H420M40 198H200L230 170H330M890 220H1080L1110 190H1180" stroke="url(#line)" stroke-width="2" fill="none"/>
+<text x="600" y="106" fill="#eef5ff" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700" text-anchor="middle" letter-spacing="2">MAYUR PISAL</text>
+<text x="600" y="139" fill="#91b9f3" font-family="Arial,Helvetica,sans-serif" font-size="13" text-anchor="middle" letter-spacing="3">CYBERSECURITY • SOFTWARE BUILDER • MAYUU LABS</text>
+<rect x="430" y="165" width="340" height="30" rx="15" fill="#0c1b36" stroke="#214d91"/>
+<text x="600" y="185" fill="#c9ddff" font-family="monospace" font-size="11" text-anchor="middle" letter-spacing="1">SECURE • BUILD • INNOVATE</text>
+</svg>
