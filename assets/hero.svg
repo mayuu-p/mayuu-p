@@ -4,11 +4,7 @@
     .ta { fill: url(#ai); }
     .s  { font: 500 14px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: .3px; fill: #9CA3AF; }
     .k  { font: 700 11px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; letter-spacing: 3px; fill: #3B82F6; }
-    .ticker { font: 500 12px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #BFDBFE; opacity: 0; animation: tickerSwap 12s infinite; }
-    .line1 { animation-delay: 0s; }
-    .line2 { animation-delay: 4s; }
-    .line3 { animation-delay: 8s; }
-    @keyframes tickerSwap { 0%, 2% { opacity: 0; } 5%, 28% { opacity: 1; } 32%, 100% { opacity: 0; } }
+    .r  { font: 500 14px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #BFDBFE; opacity: 0; animation: rot 9s infinite; }
     .p  { font: 700 14px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #3B82F6; }
     .field line { stroke: #1E3A8A; stroke-width: 1; opacity: .55; }
     .field circle { fill: #3B82F6; opacity: .45; }
@@ -16,6 +12,7 @@
     .cur { animation: blink 1s steps(1) infinite; }
     @keyframes pulse { 0%,100% { opacity: .25; } 50% { opacity: .9; } }
     @keyframes blink { 0%,50% { opacity: 1; } 51%,100% { opacity: 0; } }
+    @keyframes rot { 0% { opacity: 0; transform: translateY(4px); } 4%,29% { opacity: 1; transform: translateY(0); } 33%,100% { opacity: 0; transform: translateY(-4px); } }
   </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#0B1220"/></linearGradient>
@@ -38,8 +35,6 @@
 
   <rect x="210.0" y="190" width="380" height="32" rx="16" fill="#0F172A" stroke="#1E3A8A"/>
   <text x="228.0" y="211" class="p">&gt;</text>
-  <text x="400.0" y="211" class="ticker line1" text-anchor="middle">Cybersecurity, simply</text>
-  <text x="400.0" y="211" class="ticker line2" text-anchor="middle">Build. Test. Secure.</text>
-  <text x="400.0" y="211" class="ticker line3" text-anchor="middle">Learn. Build. Repeat.</text>
-  <rect class="cur" x="552.0" y="199" width="7" height="14" rx="1" fill="#60A5FA"/>
+  <text x="406.0" y="211" class="r" text-anchor="middle" style="animation-delay:0s">AI agents &amp; tools that actually work</text><text x="406.0" y="211" class="r" text-anchor="middle" style="animation-delay:3s">AI &amp; tech news, explained simply</text><text x="406.0" y="211" class="r" text-anchor="middle" style="animation-delay:6s">AI agents &amp; tools that actually work</text>
+  <rect class="cur" x="564.0" y="199" width="7" height="14" rx="1" fill="#60A5FA"/>
 </svg>
