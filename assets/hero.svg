@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" role="img" aria-label="Mayur Pisal. Decode AI, build with AI, one prompt at a time.">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" role="img" aria-label="Mayur Pisal. Cybersecurity, software builder, Mayuu Labs.">
   <style>
     .t  { font: 800 46px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: -1px; fill: #F9FAFB; }
     .ta { fill: url(#ai); }
@@ -31,10 +31,10 @@
   <rect x="9" y="9" width="300" height="2" rx="1" fill="url(#bar)"/>
 
   <text x="400.0" y="128" class="t" text-anchor="middle"><tspan class="ta">AI</tspan> with Aarzoo</text>
-  <text x="400.0" y="162" class="s" text-anchor="middle">Cybersecurity · Software Builder · Mayuu Labs</text>
+  <text x="400.0" y="162" class="s" text-anchor="middle">Decode AI · Build with AI · One prompt at a time</text>
 
   <rect x="210.0" y="190" width="380" height="32" rx="16" fill="#0F172A" stroke="#1E3A8A"/>
   <text x="228.0" y="211" class="p">&gt;</text>
-  <text x="406.0" y="211" class="r" text-anchor="middle" style="animation-delay:0s">Learn security. Build useful software.</text><text x="406.0" y="211" class="r" text-anchor="middle" style="animation-delay:3s">Think like an attacker. Defend like an engineer.</text><text x="406.0" y="211" class="r" text-anchor="middle" style="animation-delay:6s">One project at a time. Better every day.</text>
+  <text x="406.0" y="211" class="r" text-anchor="middle" style="animation-delay:0s">CYBERSECURITY · SOFTWARE BUILDER · MAYUU LABS</text><text x="406.0" y="211" class="r" text-anchor="middle" style="animation-delay:3s">Think like an attacker. Defend like an engineer.</text><text x="406.0" y="211" class="r" text-anchor="middle" style="animation-delay:6s">Build. Test. Secure. Repeat.</text>
   <rect class="cur" x="564.0" y="199" width="7" height="14" rx="1" fill="#60A5FA"/>
 </svg>
