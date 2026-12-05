@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280">
+<style>
+.t{font:800 44px -apple-system,'Segoe UI',Arial;fill:#F9FAFB;letter-spacing:-1px}.sub{font:500 14px Arial;fill:#9CA3AF}.mono{font:700 11px monospace;letter-spacing:3px;fill:#60A5FA}.rot{font:500 13px monospace;fill:#BFDBFE;opacity:0;animation:rot 9s infinite}.node{animation:pulse 4s ease-in-out infinite}.cur{animation:blink 1s steps(1) infinite}
+@keyframes pulse{0%,100%{opacity:.2}50%{opacity:1}}@keyframes blink{0%,50%{opacity:1}51%,100%{opacity:0}}@keyframes rot{0%{opacity:0;transform:translateY(4px)}5%,28%{opacity:1;transform:translateY(0)}33%,100%{opacity:0;transform:translateY(-4px)}}
+</style>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#0B1220"/></linearGradient><radialGradient id="glow"><stop stop-color="#1D4ED8" stop-opacity=".3"/><stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/></radialGradient><linearGradient id="blue"><stop stop-color="#60A5FA"/><stop offset="1" stop-color="#93C5FD"/></linearGradient><clipPath id="clip"><rect x="8" y="8" width="784" height="264" rx="14"/></clipPath></defs>
+<rect x="8" y="8" width="784" height="264" rx="14" fill="url(#bg)" stroke="#1F2937"/>
+<g clip-path="url(#clip)"><rect width="800" height="280" fill="url(#glow)"/>
+<g stroke="#1E3A8A" opacity=".65" stroke-width="1" fill="none">
+<path d="M35 80L110 42 185 95 260 42 342 72 420 34 505 75 590 34 680 86 760 45M20 190L100 150 180 205 260 155 340 220 430 155 510 210 600 155 690 215 780 160M110 42L100 150M185 95L180 205M260 42L260 155M342 72L340 220M420 34L430 155M505 75L510 210M590 34L600 155M680 86L690 215"/>
+</g>
+<g fill="#3B82F6"><circle class="node" cx="110" cy="42" r="3"/><circle cx="185" cy="95" r="2"/><circle class="node" cx="260" cy="42" r="3"/><circle cx="342" cy="72" r="2"/><circle class="node" cx="420" cy="34" r="3"/><circle cx="505" cy="75" r="2"/><circle class="node" cx="590" cy="34" r="3"/><circle cx="680" cy="86" r="2"/><circle class="node" cx="100" cy="150" r="3"/><circle cx="180" cy="205" r="2"/><circle class="node" cx="260" cy="155" r="3"/><circle cx="340" cy="220" r="2"/><circle class="node" cx="430" cy="155" r="3"/><circle cx="510" cy="210" r="2"/><circle class="node" cx="600" cy="155" r="3"/><circle cx="690" cy="215" r="2"/></g>
+<g fill="#93C5FD"><circle r="2"><animateMotion dur="3s" repeatCount="indefinite" path="M110 42L185 95"/><animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite"/></circle><circle r="2"><animateMotion dur="3.6s" begin="1s" repeatCount="indefinite" path="M420 34L505 75"/><animate attributeName="opacity" values="0;1;0" dur="3.6s" repeatCount="indefinite"/></circle><circle r="2"><animateMotion dur="3.2s" begin="1.5s" repeatCount="indefinite" path="M510 210L600 155"/><animate attributeName="opacity" values="0;1;0" dur="3.2s" repeatCount="indefinite"/></circle></g>
+</g>
+<text x="400" y="122" text-anchor="middle" class="t"><tspan fill="url(#blue)">MAYUR</tspan> PISAL</text>
+<text x="400" y="153" text-anchor="middle" class="sub">CYBERSECURITY · SOFTWARE BUILDER · MAYUU LABS</text>
+<rect x="282" y="181" width="236" height="30" rx="15" fill="#0F172A" stroke="#1E3A8A"/><text x="302" y="201" class="mono">SECURE · BUILD · INNOVATE</text>
+<text x="400" y="242" text-anchor="middle" class="rot" style="animation-delay:0s">Learn security. Build useful software.</text><text x="400" y="242" text-anchor="middle" class="rot" style="animation-delay:3s">Think like an attacker. Defend like an engineer.</text><text x="400" y="242" text-anchor="middle" class="rot" style="animation-delay:6s">One project at a time. Better every day.</text><rect class="cur" x="558" y="232" width="6" height="14" fill="#60A5FA"/>
+</svg>
