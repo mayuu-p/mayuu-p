@@ -21,6 +21,5 @@
 <p align="center">
   <a href="https://github.com/mayuu-p"><img src="https://img.shields.io/badge/GitHub-@mayuu--p-3B82F6?style=flat-square&logo=github&logoColor=white&labelColor=1F2937"/></a>
   <a href="https://mayuu-p.github.io/Mayuu/"><img src="https://img.shields.io/badge/Portfolio-Mayuu-3B82F6?style=flat-square&logo=googlechrome&logoColor=white&labelColor=1F2937"/></a>
-  <a href="https://www.instagram.com/"><img src="https://img.shields.io/badge/Instagram-Connect-3B82F6?style=flat-square&logo=instagram&logoColor=white&labelColor=1F2937"/></a>
 </p>
 <p align="center"><sub>Stay curious. Keep building.</sub></p>
