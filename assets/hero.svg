@@ -4,7 +4,11 @@
     .ta { fill: url(#ai); }
     .s  { font: 500 14px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: .3px; fill: #9CA3AF; }
     .k  { font: 700 11px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; letter-spacing: 3px; fill: #3B82F6; }
-    .ticker { font: 500 12px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #BFDBFE; }
+    .ticker { font: 500 12px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #BFDBFE; opacity: 0; animation: tickerSwap 12s infinite; }
+    .line1 { animation-delay: 0s; }
+    .line2 { animation-delay: 4s; }
+    .line3 { animation-delay: 8s; }
+    @keyframes tickerSwap { 0%, 2% { opacity: 0; } 5%, 28% { opacity: 1; } 32%, 100% { opacity: 0; } }
     .p  { font: 700 14px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #3B82F6; }
     .field line { stroke: #1E3A8A; stroke-width: 1; opacity: .55; }
     .field circle { fill: #3B82F6; opacity: .45; }
@@ -34,6 +38,8 @@
 
   <rect x="140.0" y="190" width="520" height="32" rx="16" fill="#0F172A" stroke="#1E3A8A"/>
   <text x="160.0" y="211" class="p">&gt;</text>
-  <text x="400.0" y="211" class="ticker" text-anchor="middle">Build. Test. Secure. Repeat.</text>
-  <rect class="cur" x="628.0" y="199" width="7" height="14" rx="1" fill="#60A5FA"/>
+  <text x="180.0" y="211" class="ticker line1">Cybersecurity, explained simply</text>
+  <text x="180.0" y="211" class="ticker line2">Build useful things with one prompt</text>
+  <text x="180.0" y="211" class="ticker line3">Learn. Build. Secure. Repeat.</text>
+  <rect class="cur" x="438.0" y="199" width="7" height="14" rx="1" fill="#60A5FA"/>
 </svg>
