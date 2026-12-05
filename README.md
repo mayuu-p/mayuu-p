@@ -1,14 +1,18 @@
 <!-- ───────────────────────────── HERO ───────────────────────────── -->
 <p align="center">
-  <img src="assets/hero.svg?v=20261205-1931" alt="Mayur Pisal. Cybersecurity, software builder, Mayuu Labs." width="680" />
+  <img src="assets/hero.svg?v=20261205-profile-v2" alt="Mayur Pisal. Cybersecurity, software builder, Mayuu Labs." width="680" />
 </p>
 
 <!-- ───────────────────────────── ABOUT ───────────────────────────── -->
 <p align="center"><img src="assets/sections/about.svg" alt="About" width="680" /></p>
 
 <p align="center">
-  <img src="assets/about.svg" alt="Mayur Pisal, cybersecurity learner and software builder. Building practical software and exploring cybersecurity, ethical hacking and secure digital systems." width="680" />
+  <img src="assets/about.svg" alt="Mayur Pisal — cybersecurity learner and software builder." width="680" />
 </p>
+
+I’m **Mayur Pisal** — a cybersecurity learner and software builder interested in **ethical hacking, defensive security, digital forensics, and full-stack development**. I learn by building practical projects, understanding how systems work, and finding ways to make them more secure.
+
+I’m currently exploring web security, Linux, networking, backend systems, databases, and privacy-first tools. My long-term goal is to grow **Mayuu Labs** into a cybersecurity and software brand focused on useful, secure products.
 
 <!-- ───────────────────────────── WHAT I DO ───────────────────────────── -->
 <p align="center"><img src="assets/sections/what-i-do.svg" alt="What I Do" width="680" /></p>
@@ -16,6 +20,21 @@
 <p align="center">
   <img src="assets/what-i-do.svg" alt="Cybersecurity and software products: security fundamentals, ethical testing, defensive security, web applications, business dashboards and backend-powered tools." width="680" />
 </p>
+
+<!-- ───────────────────────────── SELECTED PROJECTS ───────────────────────────── -->
+## Selected Projects
+
+| Project | What it does |
+|---|---|
+| [Mayuu Digital Forensics Lab](https://github.com/mayuu-p/Mayuu_Forensic) | Privacy-first image evidence workspace with metadata inspection and SHA-256 hashing. Prototype in progress. |
+| [MAYUU Control Centre](https://github.com/mayuu-p/MAYUU-Control-Centre) | Dark, responsive command-centre interface for managing and exploring a GitHub workspace. UI starter. |
+| [QR Restaurant Ordering System](https://github.com/mayuu-p/Qr-system-) | QR-based table ordering workflow with customer menu and staff-side order handling. |
+| [Dairy Management](https://mayuu-p.github.io/Dairy-Management-/) | Dairy operations app concept for milk records, buyers, expenses and payments. |
+| [Medical Store](https://mayuu-p.github.io/Medical-Store/) | Pharmacy management and billing project. |
+
+## Currently Learning & Exploring
+
+Linux · Networking · Web Security · Ethical Hacking · Digital Forensics · JavaScript · Python · React · SQL · Backend Development
 
 <!-- ───────────────────────────── NEURAL COMMITS ───────────────────────────── -->
 <p align="center"><img src="assets/sections/neural-commits.svg" alt="Neural Commits" width="680" /></p>
