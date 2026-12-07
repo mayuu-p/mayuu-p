@@ -3,6 +3,10 @@
   <img src="assets/hero-mayur.svg" alt="Mayur Pisal — cybersecurity learner, software builder and Mayuu Labs." width="680" />
 </p>
 
+<p align="center"><strong>Mayur Pisal (Mayuu)</strong> · Software Developer · Cybersecurity Enthusiast</p>
+<p align="center">I build practical web applications and explore cybersecurity, ethical hacking and secure software development.</p>
+<p align="center"><a href="https://mayuu-p.github.io/Mayuu/">Official Portfolio</a> · <a href="https://github.com/mayuu-p">GitHub Profile</a></p>
+
 <!-- ───────────────────────────── ABOUT ───────────────────────────── -->
 <p align="center"><img src="assets/sections/about.svg" alt="About" width="680" /></p>
 <p align="center">
