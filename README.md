@@ -71,7 +71,7 @@ Digital-forensics tooling and experiments.
 ## ✧ Neural Commits
 
 <div align="center">
-<a href="https://github.com/mayuu-p?tab=overview"><img src="https://ghchart.rshah.org/8b5cf6/mayuu-p" alt="Mayuu-p GitHub contribution calendar" width="100%" /></a>
+<a href="https://github.com/mayuu-p?tab=overview"><img src="github-metrics.svg" alt="Automatically updated contribution calendar and activity metrics" width="100%" /></a>
 <a href="https://github.com/mayuu-p?tab=overview">Open full contribution history ↗</a>
 </div>
 
