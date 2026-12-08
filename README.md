@@ -23,6 +23,17 @@
 </p>
 
 <p align="center">
+  <img src="assets/sections/github-stats-blue.svg" width="800" alt="GitHub Stats and Graphs" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mayuu-p&show_icons=true&hide_border=true&bg_color=0b1b35&title_color=60a5fa&icon_color=38bdf8&text_color=cbd5e1" height="165" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=mayuu-p&theme=transparent&hide_border=true&background=0b1b35&ring=3b82f6&fire=38bdf8&currStreakLabel=60a5fa&sideLabels=cbd5e1&dates=94a3b8" height="165" alt="GitHub contribution streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayuu-p&bg_color=0b1b35&color=bfdbfe&line=3b82f6&point=38bdf8&area=true&hide_border=true" width="100%" alt="GitHub activity graph" />
+</p>
+
+<p align="center">
   <img src="assets/sections/neural-commits.svg" width="800" alt="Neural Commits" />
 </p>
 <p align="center">
