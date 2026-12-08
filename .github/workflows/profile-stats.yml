@@ -1,5 +1,10 @@
 name: Refresh profile metrics
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-stats.yml"
+      - ".github/scripts/update_profile_stats.py"
   schedule:
     - cron: "23 2 * * *"
   workflow_dispatch:
