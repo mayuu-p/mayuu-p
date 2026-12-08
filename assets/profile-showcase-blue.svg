@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-label="Mayur Pisal profile overview: from ideas to secure software">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1b35"/><stop offset="1" stop-color="#080f1e"/></linearGradient><linearGradient id="a" x1="0" x2="1"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs>
+<rect x="8" y="8" width="884" height="324" rx="18" fill="url(#b)" stroke="#1e3a8a"/>
+<text x="34" y="44" font-family="monospace" font-size="11" letter-spacing="3" fill="#60a5fa">PROFILE / 001</text>
+<text x="34" y="83" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#f8fafc">From idea to production.</text>
+<text x="34" y="111" font-family="Arial,sans-serif" font-size="14" fill="#94a3b8">I learn by building practical software and exploring how to make</text>
+<text x="34" y="132" font-family="Arial,sans-serif" font-size="14" fill="#94a3b8">digital systems safer, more reliable and useful.</text>
+<rect x="34" y="158" width="400" height="145" rx="12" fill="#0c1d38" stroke="#1e40af"/>
+<circle cx="66" cy="190" r="15" fill="#172f56" stroke="#60a5fa"/><path d="M59 190h14M66 183v14" stroke="#93c5fd" stroke-width="2"/>
+<text x="92" y="194" font-family="monospace" font-size="11" letter-spacing="1.5" fill="#60a5fa">01 / SECURITY</text>
+<text x="54" y="231" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#f8fafc">Cybersecurity</text>
+<text x="54" y="255" font-family="Arial,sans-serif" font-size="13" fill="#bfdbfe">Ethical hacking · Web security</text>
+<text x="54" y="276" font-family="Arial,sans-serif" font-size="13" fill="#bfdbfe">Digital forensics · Secure systems</text>
+<rect x="454" y="158" width="412" height="145" rx="12" fill="#0c1d38" stroke="#1e40af"/>
+<circle cx="486" cy="190" r="15" fill="#172f56" stroke="#60a5fa"/><path d="M478 187h16v10h-16zM481 183h10" stroke="#93c5fd" stroke-width="1.5" fill="none"/>
+<text x="512" y="194" font-family="monospace" font-size="11" letter-spacing="1.5" fill="#60a5fa">02 / BUILD</text>
+<text x="474" y="231" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#f8fafc">Software &amp; Products</text>
+<text x="474" y="255" font-family="Arial,sans-serif" font-size="13" fill="#bfdbfe">Web apps · APIs &amp; databases</text>
+<text x="474" y="276" font-family="Arial,sans-serif" font-size="13" fill="#bfdbfe">Automation · Mayuu Labs</text>
+<path d="M34 316H866" stroke="#1e40af" opacity=".7"/><circle cx="34" cy="316" r="3" fill="#38bdf8"/><circle cx="866" cy="316" r="3" fill="#38bdf8"/>
+</svg>
