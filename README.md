@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile.svg?v=20261208-2" alt="Mayur Pisal — purple neon cybersecurity profile dashboard" width="100%" />
+<img src="assets/profile.svg?v=20261208-3" alt="Mayur Pisal — purple neon cybersecurity profile dashboard" width="100%" />
 
 <p>
   <a href="https://github.com/mayuu-p">GitHub</a> &nbsp;·&nbsp;
